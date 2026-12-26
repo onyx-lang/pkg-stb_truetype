@@ -2,11 +2,12 @@ package {
     name "stb_truetype" 
     author "Brendan Hansen" 
     url "git://onyxlang.io/repo/stb_truetype" 
-    description "stb_truetype.h binding for Onyx"
-    version "0.0.8" 
+    description "stb_truetype.h binding for Onyx" 
+    version "0.0.9" 
 }
 
 config {
     dependency_source_path "./lib" 
     dependency_binary_path "./bin" 
 }
+
