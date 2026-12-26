@@ -1,0 +1,14 @@
+package stb_truetype
+
+stbtt_pack_context :: struct #align 4 #size 44 {}
+
+stbtt_packedchar :: struct #size 28 {
+    x0, y0, x1, y1: u16;
+    xoff, yoff, xadvance: f32;
+    xoff2, yoff2: f32;
+}
+
+stbtt_aligned_quad :: struct #size 32 {
+    x0, y0, s0, t0 : f32;
+    x1, y1, s1, t1 : f32;
+}
